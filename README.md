@@ -17,7 +17,7 @@ Explore the Olist E-Commerce Performance Dashboard.
 
 Scan the QR code below using your mobile phone to access the interactive report.
 
-![Olist Power BI Dashboard QR Code](screenshots/olists-powerbi-QR-code.jpg)
+![Olist Power BI Dashboard QR Code](olist_powerbi_github_project/screenshots/Olists powerbi-QR-code.jpg)
 
 
 ## Business Objectives
