@@ -11,6 +11,15 @@ The aim of the project is to explore e-commerce performance across sales, custom
 
 The dashboard provides an executive overview alongside dedicated customer and product analysis pages, allowing users to explore different aspects of marketplace performance through interactive visualisations and filters.
 
+## 📱 Access the Interactive Power BI Dashboard
+
+Explore the Olist E-Commerce Performance Dashboard.
+
+Scan the QR code below using your mobile phone to access the interactive report.
+
+![Olists Power BI Dashboard QR Code](downloads/olists-powerbi-QR-code-.png)
+
+
 ## Business Objectives
 
 The key objectives of this analysis are to:
