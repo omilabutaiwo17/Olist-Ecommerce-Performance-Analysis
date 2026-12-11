@@ -15,7 +15,7 @@ The dashboard provides an executive overview alongside dedicated customer and pr
 
 Explore the Olist E-Commerce Performance Dashboard.
 
-Scan the QR code below using your mobile phone to access the interactive report.
+Scan the QR code using your mobile phone to access the interactive report.
 <img width="190" height="217" alt="Olists powerbi QR code" src="https://github.com/user-attachments/assets/156c1abd-5ed7-4c0f-9e40-50404b66af21" />
 
 
@@ -76,6 +76,7 @@ This page provides a high-level overview of Olist's marketplace performance.
 Watch the interactive Power BI dashboard demonstration:
 
 [▶ Watch Executive Overview Video](video/olist-executive-dashboard-demo.mp4)
+"C:\Users\omila\OneDrive\Desktop\github screenshots\Olist Executive dasboard snippet.mp4"
 
 ### 2. Customer Analysis
 
