@@ -62,7 +62,11 @@ This page provides a high-level overview of Olist's marketplace performance.
 - The `beleza_saude` product category recorded the highest displayed category sales, at approximately $1.26M.
 - Approximately 97.02% of recorded orders were delivered.
 
-![Executive Overview]("C:\Users\omila\OneDrive\Desktop\github screenshots\Olist Executive dasboard snippet.mp4")
+## Executive Dashboard Walkthrough
+
+Watch the interactive Power BI dashboard demonstration:
+
+[▶ Watch Executive Overview Video](video/olist-executive-dashboard-demo.mp4)
 
 ### 2. Customer Analysis
 
