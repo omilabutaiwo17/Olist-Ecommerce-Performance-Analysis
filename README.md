@@ -73,7 +73,7 @@ This page provides a high-level overview of Olist's marketplace performance.
 
 ## Executive Dashboard Walkthrough
 
-Watch the interactive Power BI dashboard demonstration:
+A glimpse of the interactive Power BI dashboard :
 <img width="1625" height="921" alt="Olist Executive  Page" src="https://github.com/user-attachments/assets/5e96dab1-b9e7-4db6-9d20-c6c99c5c7004" />
 
 
@@ -102,7 +102,8 @@ This page explores customer distribution, purchasing activity and sales contribu
 - The average orders per customer was 1.00.
 - Customer distribution and purchasing activity vary across Brazilian states.
 
-![Customer Analysis](screenshots/customer-analysis.webp)
+<img width="1920" height="1080" alt="Olist Customer Analysis" src="https://github.com/user-attachments/assets/e2fd7517-4132-4d69-8b2f-a58fe115e36d" />
+
 
 ### 3. Product Analysis
 
@@ -129,7 +130,8 @@ This page focuses on product performance, category sales and product-level sales
 - The `cama_mesa_banho` category generated approximately $1.04M.
 - The product-level sales visualisation displays approximately $180K associated with blank product IDs, highlighting an area for further data-quality investigation.
 
-![Product Analysis](screenshots/product-analysis.webp)
+<img width="1920" height="1080" alt="Olist Product Analysis" src="https://github.com/user-attachments/assets/be072d32-1e7a-479f-bbdd-d5eff051f19c" />
+
 
 ## Interactive Dashboard Features
 
