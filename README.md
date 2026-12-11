@@ -74,9 +74,9 @@ This page provides a high-level overview of Olist's marketplace performance.
 ## Executive Dashboard Walkthrough
 
 Watch the interactive Power BI dashboard demonstration:
+<img width="1625" height="921" alt="Olist Executive  Page" src="https://github.com/user-attachments/assets/5e96dab1-b9e7-4db6-9d20-c6c99c5c7004" />
 
-[▶ Watch Executive Overview Video](video/olist-executive-dashboard-demo.mp4)
-"C:\Users\omila\OneDrive\Desktop\github screenshots\Olist Executive dasboard snippet.mp4"
+
 
 ### 2. Customer Analysis
 
